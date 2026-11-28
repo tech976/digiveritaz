@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /thank-you/
-Disallow: /wp-admin/
 Disallow: /cdn-cgi/
 Disallow: /*?lang=
 

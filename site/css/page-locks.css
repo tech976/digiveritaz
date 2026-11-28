@@ -65,3 +65,16 @@
   pointer-events:auto !important;
   -webkit-tap-highlight-color:rgba(34,197,94,.18) !important;
 }
+
+/* Audit A5: the nav CTA now reads "Get a Free Proposal" (longer than the old
+   "Book A Call"). Between the hamburger breakpoint and ~1280px the row overflowed,
+   so tighten link and button padding in that band only. */
+@media (min-width:1051px) and (max-width:1279px){
+  .site-header .nav ul{gap:0}
+  .site-header .nav a.navlink{padding:10px 11px;font-size:.94rem}
+  .site-header .nav .cta .btn{padding:13px 20px}
+}
+@media (min-width:1051px) and (max-width:1180px){
+  .site-header .nav a.navlink{padding:9px 9px;font-size:.9rem}
+  .site-header .nav .cta .btn{padding:12px 15px;font-size:.9rem}
+}

@@ -530,7 +530,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var html = ''
       +'<div class="dvm-card" role="document">'
       +'<button class="dvm-close" type="button" aria-label="Close">&times;</button>'
-      +'<h2 class="dvm-title">Lets Get Project Started</h2>'
+      +'<h2 class="dvm-title">Let&#39;s Get Your Project Started</h2>'
       +'<p class="dvm-sub">Share your goals, budget and timeline &mdash; we&rsquo;ll send a tailored proposal within one business day.</p>'
       +'<form id="dvm-form" class="dvm-form" novalidate>'
       +'<input type="hidden" name="_subject" value="New lead from DigiVeritaz (popup)">'
@@ -723,7 +723,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('.dv-mbar')) return;
     var bar = document.createElement('div');
     bar.className = 'dv-mbar';
-    bar.innerHTML = '<button type="button" class="dv-m-call">Book a Call</button>'
+    bar.innerHTML = '<button type="button" class="dv-m-call">Free Proposal</button>'
       + '<button type="button" class="dv-m-chat">' + CHAT + 'Live Chat</button>';
     document.body.appendChild(bar);
 
@@ -826,7 +826,7 @@ document.addEventListener('DOMContentLoaded', function () {
         '<button class="dvc-x" aria-label="Close">&times;</button></div>' +
       '<div class="dvc-body" id="dvc-body"></div>' +
       '<div class="dvc-chips">' +
-        '<a class="dvc-chip dvc-book" href="' + BOOK + '">' + I_CAL + 'Book a call</a>' +
+        '<a class="dvc-chip dvc-book" href="' + BOOK + '">' + I_CAL + 'Get a free proposal</a>' +
       '</div>' +
       '<div class="dvc-foot"><textarea id="dvc-ta" rows="1" placeholder="Type your message…"></textarea>' +
         '<button class="dvc-send" id="dvc-send" aria-label="Send">' + I_SEND + '</button></div>';
