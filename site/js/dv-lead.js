@@ -17,7 +17,7 @@
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycby3DZjNUqSEU2Pg2rv45pnYTZT78L4405Et0SJ_NOBybsDLyd6ZWzxlSaEMx1TnKZkc/exec';
   var DVL_LOAD = Date.now();
   /* same 12 services as the wide popup so both write identical Sheet columns ([value, label]) */
-  var SERVICES = [['Organic Marketing','Content Marketing'],['Paid Social Media','Paid Social Media Advertising'],['PPC','Search PPC (Google Ads)'],['Performance Marketing','Performance Marketing'],['E-commerce','E-commerce Platforms'],['Data Strategy','Data Strategy & Consulting'],['Native Advertising','Native Advertising'],['WhatsApp','WhatsApp Marketing'],['Branding','Branding & Design'],['SEO','SEO'],['GSO','Generative Engine Optimisation'],['Tech & Development','Tech & Development']];
+  var SERVICES = [['Organic Marketing','Organic Marketing'],['Paid Social Media','Paid Social Media Advertising'],['PPC','Search PPC (Google Ads)'],['Performance Marketing','Performance Marketing'],['E-commerce','E-commerce Platforms'],['Data Strategy','Data Strategy & Consulting'],['Native Advertising','Native Advertising'],['WhatsApp','WhatsApp Marketing'],['Branding','Branding & Design'],['SEO','SEO'],['GSO','Generative Engine Optimisation'],['Tech & Development','Tech & Development']];
 
   var leadId = '', jsok = '', state = {}, savedOnce = false, completed = false, step = 1, inline = false, formStart = 0;
 
@@ -178,7 +178,7 @@
     +   '<div class="dvl-f"><select name="service" id="dvl-service">'+opts+'</select></div>'
     +   '<div class="dvl-f"><div class="dvl-phone"><span class="dvl-cc">🇮🇳 +91</span><input type="tel" name="phone" id="dvl-phone" inputmode="numeric" maxlength="11" placeholder="Enter phone number" autocomplete="tel"></div></div>'
     +   '<div class="dvl-note">'+WA_ICON+'You’ll receive updates on WhatsApp</div>'
-    +   '<label class="dvl-consent"><input type="checkbox" id="dvl-consent" checked><span>I agree to DigiVeritaz’s <a href="/terms/" target="_blank" rel="noopener">T&amp;C</a> and <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>. This consent overrides any DNC/NDNC registration.</span></label>'
+    +   '<label class="dvl-consent"><input type="checkbox" id="dvl-consent" checked><span>I agree to DigiVeritaz’s <a href="/terms-and-conditions/" target="_blank" rel="noopener">T&amp;C</a> and <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>, and to being contacted by phone, WhatsApp or email about my enquiry.</span></label>'
     +   '<button class="dvl-btn" type="button" id="dvl-proceed">Proceed</button>'
     + '</div>'
     + '<div class="dvl-step" data-step="otp">'

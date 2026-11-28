@@ -100,3 +100,19 @@
 body.home-themed .site-footer h2:not(.foot-askai-title){font-family:'Inter Tight',Inter,sans-serif;font-size:1.1rem;font-weight:800;letter-spacing:-.015em;line-height:.95;color:var(--dvh-ink)}
 [data-theme="dark"] body.home-themed .site-footer h2:not(.foot-askai-title){color:#f1f5f9}
 body.home-themed .site-footer .foot-askai-title{line-height:.95}
+/* B3: rating badges are links to the live profiles */
+a.mini-rating{text-decoration:none;transition:border-color .2s,box-shadow .2s}a.mini-rating:hover{border-color:#22c55e;box-shadow:0 6px 16px rgba(22,163,74,.15)}
+/* B9: hero review cards link to the matching case study */
+.rev-case{display:inline-block;margin-top:10px;font-size:.8rem;font-weight:600;color:#16a34a;text-decoration:none}.rev-case:hover{text-decoration:underline}
+.tcard2 .role2 a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* C2: cookie notice */
+.dv-cookie{position:fixed;left:16px;bottom:16px;z-index:9990;max-width:420px;display:flex;gap:12px;align-items:center;padding:12px 14px;background:#0b1220;color:#e2e8f0;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.25);font-size:.82rem;line-height:1.45}
+.dv-cookie p{margin:0;color:#e2e8f0!important;font-size:inherit}.dv-cookie a{color:#86efac}.dv-cookie button{flex:0 0 auto;border:0;border-radius:999px;padding:8px 16px;background:#22c55e;color:#0b1220;font-weight:700;cursor:pointer}
+@media (max-width:760px){.dv-cookie{left:10px;right:10px;max-width:none;bottom:84px}}
+/* D15: blog category chips */
+.blog-cats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.blog-cats a{padding:8px 14px;border:1px solid #e2e8f0;border-radius:999px;font-size:.86rem;font-weight:600;color:#334155;text-decoration:none;background:#fff}
+.blog-cats a:hover{border-color:#22c55e;color:#16a34a}.blog-cats a[aria-current="page"]{background:#22c55e;border-color:#22c55e;color:#0b1220}
+[data-theme="dark"] .blog-cats a{background:#0f172a;border-color:#1e293b;color:#cbd5e1}[data-theme="dark"] .blog-cats a[aria-current="page"]{background:#22c55e;color:#0b1220}
+
+/* Links inside the legal pages and the Locations hub (.container.prose) read as links */
+.container.prose a{color:#16a34a;text-decoration:underline;text-underline-offset:2px}[data-theme="dark"] .container.prose a{color:#4ade80}

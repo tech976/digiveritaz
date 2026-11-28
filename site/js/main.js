@@ -505,7 +505,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var MSG91 = { widgetId: '3666766e6633313737383230', tokenAuth: '520932TU9OQwuB86a3942beP1' };
   var DVM_LOAD = Date.now();
   var SERVICES = [
-    ['Organic Marketing','Content Marketing'],
+    ['Organic Marketing','Organic Marketing'],
     ['Paid Social Media','Paid Social Media Advertising'],
     ['PPC','Search PPC (Google Ads)'],
     ['Performance Marketing','Performance Marketing'],
@@ -661,14 +661,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /* CTAs are NOT wired to this wide popup. They open the "Get Your Free Proposal"
      phone popup, handled by dv-lead.js — which we load here on every page. */
-  function loadDvLead(){ if (window.__dvLeadV2 || document.getElementById('dvlead-js')) return; var s=document.createElement('script'); s.id='dvlead-js'; s.src='/js/dv-lead.min.js?v=1793349487'; document.head.appendChild(s); }
+  function loadDvLead(){ if (window.__dvLeadV2 || document.getElementById('dvlead-js')) return; var s=document.createElement('script'); s.id='dvlead-js'; s.src='/js/dv-lead.min.js?v=1795885891'; document.head.appendChild(s); }
 
   /* Blog posts get the sidebar lead form + mid-article CTA. Loaded here (not hard-coded
      into each post) so all existing AND all future blog pages pick it up automatically. */
   function loadBlogCta(){
     if (!/^\/blog\/[^/]+\/?$/.test(location.pathname)) return;   // posts only, not /blog/ index
     if (window.__dvBlogCta || document.getElementById('dvblogcta-js')) return;
-    var s=document.createElement('script'); s.id='dvblogcta-js'; s.src='/js/blog-cta.min.js?v=1791200000'; document.head.appendChild(s);
+    var s=document.createElement('script'); s.id='dvblogcta-js'; s.src='/js/blog-cta.min.js?v=1795885891'; document.head.appendChild(s);
   }
 
   function isDesktop(){ return window.matchMedia ? window.matchMedia('(min-width: 1024px)').matches : (window.innerWidth>=1024); }
@@ -1225,3 +1225,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return out;
   };
 })();
+;(function(){try{if(localStorage.getItem('dv-cookie-ok'))return;}catch(e){}
+function show(){if(document.querySelector('.dv-cookie'))return;var d=document.createElement('div');d.className='dv-cookie';d.setAttribute('role','region');d.setAttribute('aria-label','Cookie notice');
+d.innerHTML='<p>We use cookies for analytics and ad measurement (Google, Meta, Microsoft Clarity). <a href="/privacy-policy/#cookies">Learn more</a></p><button type="button">OK</button>';
+d.querySelector('button').addEventListener('click',function(){try{localStorage.setItem('dv-cookie-ok','1');}catch(e){}d.remove();});document.body.appendChild(d);}
+if(document.readyState!=='loading')show();else document.addEventListener('DOMContentLoaded',show);})();
