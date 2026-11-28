@@ -91,3 +91,12 @@
   .site-header .nav .cta{margin-left:2px}
   .site-header .nav .cta .btn{padding:11px 13px;font-size:.86rem}
 }
+/* B14: hero feed cards are sample dashboards, not client results — say so. */
+.smm-feed::after{content:"Illustrative examples";font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#64748b;text-align:right;padding-right:4px}
+[data-theme="dark"] .smm-feed::after{color:#94a3b8}
+/* D10: footer column headings are h2 now (were h4, skipping a level); keep the old look. */
+.site-footer h2:not(.foot-askai-title){color:#0b1220;font-weight:800;font-size:1rem;line-height:1.2;margin:0 0 22px;letter-spacing:.06em;text-transform:uppercase}
+[data-theme="dark"] .site-footer h2:not(.foot-askai-title){color:#fff}
+body.home-themed .site-footer h2:not(.foot-askai-title){font-family:'Inter Tight',Inter,sans-serif;font-size:1.1rem;font-weight:800;letter-spacing:-.015em;line-height:.95;color:var(--dvh-ink)}
+[data-theme="dark"] body.home-themed .site-footer h2:not(.foot-askai-title){color:#f1f5f9}
+body.home-themed .site-footer .foot-askai-title{line-height:.95}

@@ -505,17 +505,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var MSG91 = { widgetId: '3666766e6633313737383230', tokenAuth: '520932TU9OQwuB86a3942beP1' };
   var DVM_LOAD = Date.now();
   var SERVICES = [
-    ['Organic Marketing','Organic Marketing'],
+    ['Organic Marketing','Content Marketing'],
     ['Paid Social Media','Paid Social Media Advertising'],
-    ['PPC','Pay-Per-Click Advertising'],
+    ['PPC','Search PPC (Google Ads)'],
     ['Performance Marketing','Performance Marketing'],
     ['E-commerce','E-commerce Platforms'],
     ['Data Strategy','Data Strategy & Consulting'],
     ['Native Advertising','Native Advertising'],
     ['WhatsApp','WhatsApp Marketing'],
     ['Branding','Branding & Design'],
-    ['SEO','Search Engine Optimization'],
-    ['GSO','Generative Search Optimisation'],
+    ['SEO','SEO'],
+    ['GSO','Generative Engine Optimisation'],
     ['Tech & Development','Tech & Development']
   ];
   var ready=false, verified=false, sent=false, dvmLeadId='', warmed=false;
@@ -545,7 +545,7 @@ document.addEventListener('DOMContentLoaded', function () {
       +'</div>'
       +'<div class="dvm-row">'
       +'<div class="dvm-field"><label>Company Name</label><input type="text" name="company" placeholder="Company"></div>'
-      +'<div class="dvm-field col2"><label>Budget Range <span class="req">*</span></label><select name="budget" required><option value="">-- Please select budget range --</option><option>INR 40k &ndash; 60k</option><option>INR 60k to 1 Lac</option><option>INR 1 Lac and above</option></select></div>'
+      +'<div class="dvm-field col2"><label>Budget Range <span class="req">*</span></label><select name="budget" required><option value="">-- Please select budget range --</option><option value="Under INR 40k">Under ₹40,000</option><option value="INR 40k – 60k">₹40,000 &ndash; ₹60,000</option><option value="INR 60k to 1 Lac">₹60,000 &ndash; ₹1 lakh</option><option value="INR 1 Lac and above">₹1 lakh and above</option><option value="Not sure yet">Not sure yet</option></select></div>'
       +'</div>'
       +'<div class="dvm-seclabel">Select the Services You Need</div>'
       +'<div class="dvm-checks">'+checks+'</div>'

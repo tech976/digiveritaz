@@ -17,7 +17,7 @@
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycby3DZjNUqSEU2Pg2rv45pnYTZT78L4405Et0SJ_NOBybsDLyd6ZWzxlSaEMx1TnKZkc/exec';
   var DVL_LOAD = Date.now();
   /* same 12 services as the wide popup so both write identical Sheet columns ([value, label]) */
-  var SERVICES = [['Organic Marketing','Organic Marketing'],['Paid Social Media','Paid Social Media Advertising'],['PPC','Pay-Per-Click Advertising'],['Performance Marketing','Performance Marketing'],['E-commerce','E-commerce Platforms'],['Data Strategy','Data Strategy & Consulting'],['Native Advertising','Native Advertising'],['WhatsApp','WhatsApp Marketing'],['Branding','Branding & Design'],['SEO','Search Engine Optimization'],['GSO','Generative Search Optimisation'],['Tech & Development','Tech & Development']];
+  var SERVICES = [['Organic Marketing','Content Marketing'],['Paid Social Media','Paid Social Media Advertising'],['PPC','Search PPC (Google Ads)'],['Performance Marketing','Performance Marketing'],['E-commerce','E-commerce Platforms'],['Data Strategy','Data Strategy & Consulting'],['Native Advertising','Native Advertising'],['WhatsApp','WhatsApp Marketing'],['Branding','Branding & Design'],['SEO','SEO'],['GSO','Generative Engine Optimisation'],['Tech & Development','Tech & Development']];
 
   var leadId = '', jsok = '', state = {}, savedOnce = false, completed = false, step = 1, inline = false, formStart = 0;
 
@@ -194,7 +194,7 @@
     + '</div>'
     + '<div class="dvl-step" data-step="3">'
     +   '<div class="dvl-f"><label>Company / Website</label><input type="text" name="company" id="dvl-company" placeholder="Company name or website" autocomplete="organization"></div>'
-    +   '<div class="dvl-f"><label>Budget Range</label><select name="budget" id="dvl-budget"><option value="">-- Please select budget range --</option><option>INR 40k &ndash; 60k</option><option>INR 60k to 1 Lac</option><option>INR 1 Lac and above</option></select></div>'
+    +   '<div class="dvl-f"><label>Budget Range</label><select name="budget" id="dvl-budget"><option value="">-- Please select budget range --</option><option value="Under INR 40k">Under ₹40,000</option><option value="INR 40k – 60k">₹40,000 &ndash; ₹60,000</option><option value="INR 60k to 1 Lac">₹60,000 &ndash; ₹1 lakh</option><option value="INR 1 Lac and above">₹1 lakh and above</option><option value="Not sure yet">Not sure yet</option></select></div>'
     +   '<div class="dvl-f"><label>Select the services you need</label><div class="dvl-checks">'+checks+'</div></div>'
     +   '<div class="dvl-f"><label>What do you need help with?</label><textarea name="message" id="dvl-message" rows="3" placeholder="Goals, budget, timeline, platforms…"></textarea></div>'
     +   '<div class="dvl-actions"><button class="dvl-back" type="button" data-goto="2">Back</button><button class="dvl-btn" type="submit" id="dvl-submit">Submit &amp; Get Proposal</button></div>'
