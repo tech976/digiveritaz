@@ -116,3 +116,6 @@ a.mini-rating{text-decoration:none;transition:border-color .2s,box-shadow .2s}a.
 
 /* Links inside the legal pages and the Locations hub (.container.prose) read as links */
 .container.prose a{color:#16a34a;text-decoration:underline;text-underline-offset:2px}[data-theme="dark"] .container.prose a{color:#4ade80}
+
+/* Services hub: park the filter bar below the header, which sits under the contact bar on desktop */
+@media (min-width:1051px){.svc-hub3-tabs-wrap{top:calc(var(--dv-tb,40px) + 86px)}.svc-hub3-group{scroll-margin-top:calc(var(--dv-tb,40px) + 164px)}}
