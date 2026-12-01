@@ -252,6 +252,15 @@
 
   <!-- Blog posts -->
   <url>
+    <loc>https://www.digiveritaz.com/blog/social-media-marketing-agency-trends-2027/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.digiveritaz.com/assets/Blogs/social-media-marketing-agency-trends-2027.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.digiveritaz.com/blog/influencer-marketing-agency-trends-2027/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
