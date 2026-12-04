@@ -325,7 +325,7 @@ def job_schema():
             "hiringOrganization": {"@id": "https://www.digiveritaz.com/#organization"},
             "jobLocation": {"@type": "Place", "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "1st Floor, Ujagar Chambers, Bus Depot, Sion-Trombay Rd, opp. Deonar, Chembur",
+                "streetAddress": "919, 9th Floor, The Epicentre Above D Mart, Waman Tukaram Patil Marg, Chembur East",
                 "addressLocality": "Mumbai", "addressRegion": "Maharashtra",
                 "postalCode": "400088", "addressCountry": "IN"}},
             "jobLocationType": None if "Onsite" in plain(r["location"]) else "TELECOMMUTE",

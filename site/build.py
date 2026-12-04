@@ -137,7 +137,7 @@ ORG_SCHEMA = {
             "priceRange": "$$",
             "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "1st Floor, Ujagar Chambers, Bus Depot, Sion-Trombay Rd, opp. Deonar, Deonar, Chembur",
+                "streetAddress": "919, 9th Floor, The Epicentre Above D Mart, Waman Tukaram Patil Marg, Chembur East",
                 "addressLocality": "Mumbai",
                 "addressRegion": "Maharashtra",
                 "postalCode": "400088",
@@ -303,7 +303,7 @@ FOOT = """<footer class="site-footer" role="contentinfo">
           <h4>Get In Touch</h4>
           <div class="foot-contact-row">
             <span class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <div><strong>Mumbai HQ</strong><a href="https://maps.app.goo.gl/CpMhM2oEjRGwoBJa6" target="_blank" rel="noopener">1st Floor, Ujagar Chambers, Bus Depot, Sion&ndash;Trombay Rd, opp. Deonar, Chembur, Mumbai, Maharashtra 400088</a></div>
+            <div><strong>Mumbai HQ</strong><a href="https://maps.app.goo.gl/CpMhM2oEjRGwoBJa6" target="_blank" rel="noopener">919, 9th Floor, The Epicentre Above D Mart, Waman Tukaram Patil Marg, Chembur East, Mumbai, Maharashtra &ndash; 400088</a></div>
           </div>
           <div class="foot-contact-row">
             <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
@@ -672,7 +672,7 @@ contact_body = """
       <div class="strip-item">
         <span class="sl">Office</span>
         <a class="sv sv-brand" href="https://maps.app.goo.gl/CpMhM2oEjRGwoBJa6" target="_blank" rel="noopener">DigiVeritaz</a>
-        <span class="sv-sub">1st Floor, Ujagar Chambers<br>Bus Depot, Sion&ndash;Trombay Rd, opp. Deonar, Chembur, Mumbai, Maharashtra 400088<br>Mon&ndash;Sat &middot; 10:00 AM &ndash; 7:00 PM</span>
+        <span class="sv-sub">919, 9th Floor, The Epicentre Above D Mart<br>Waman Tukaram Patil Marg, Chembur East, Mumbai, Maharashtra &ndash; 400088<br>Mon&ndash;Sat &middot; 10:00 AM &ndash; 7:00 PM</span>
       </div>
 
     </div>
@@ -2033,7 +2033,7 @@ faqs = [
     ("How involved do I need to be?", "Flexible. Some clients prefer weekly strategy calls; others want a hands-off, turnkey engagement. We adapt to your working style."),
     ("Do you offer ongoing support?", "Yes — both retainer and project-based engagements. Most clients stay 12+ months because of the results."),
     ("How do we get started?", "Book a discovery call, share your goals and current state, and we'll come back with a custom strategy and proposal within a few days."),
-    ("Where are you based?", "Our HQ is in Chembur, Mumbai (Deonar), and we work with clients across India and overseas."),
+    ("Where are you based?", "Our HQ is in Chembur East, Mumbai, and we work with clients across India and overseas."),
 ]
 faq_html = "".join(f'<div class="faq-item"><div class="faq-q">{q}</div><div class="faq-a">{a}</div></div>' for q,a in faqs)
 faq_body = page_hero("Frequently Asked <span class=\"green_text\">Questions</span>", "Home / FAQ",
@@ -2071,7 +2071,7 @@ privacy_body = page_hero("Privacy <span class=\"green_text\">Policy</span>", "Ho
 <h2>8. Security</h2><p>We implement industry-standard safeguards to protect your data, though no method of transmission over the Internet is 100% secure.</p>
 <h2>9. External Links</h2><p>Our site may contain links to external sites whose privacy practices we do not control.</p>
 <h2>10. Marketing Opt-Out</h2><p>You can opt out of marketing communications at any time by using the unsubscribe link in our emails.</p>
-<h2>11. Contact</h2><p>Privacy Officer: Durva Mukherjee · durvamukherjee@digiveritaz.com · Ujagar Chambers, Deonar, Chembur, Mumbai, Maharashtra 400088.</p>
+<h2>11. Contact</h2><p>Privacy Officer: Durva Mukherjee · durvamukherjee@digiveritaz.com · 919, 9th Floor, The Epicentre Above D Mart, Waman Tukaram Patil Marg, Chembur East, Mumbai, Maharashtra &ndash; 400088.</p>
 <h2>12. Updates</h2><p>We may update this policy from time to time. Material changes will be communicated via our website.</p>
 </div></section>
 """
