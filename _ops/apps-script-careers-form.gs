@@ -26,7 +26,7 @@
 // ============================================================
 var SHEET_NAME = 'Applications';
 var NOTIFY_EMAILS = [
-  'gulaboshaikh@digiveritaz.com',
+  'raminasharma@digiveritaz.com',
   'durvamukherjee@digiveritaz.com',
   'hr@digiveritaz.com'
 ].join(',');
