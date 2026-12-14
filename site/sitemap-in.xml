@@ -252,6 +252,15 @@
 
   <!-- Blog posts -->
   <url>
+    <loc>https://www.digiveritaz.com/blog/online-reputation-management-services-build-trust-credibility/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.digiveritaz.com/assets/Blogs/online-reputation-management-services-build-trust-credibility.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.digiveritaz.com/blog/influencer-digital-pr-build-trust-drive-sales/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
