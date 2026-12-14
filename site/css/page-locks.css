@@ -119,3 +119,15 @@ a.mini-rating{text-decoration:none;transition:border-color .2s,box-shadow .2s}a.
 
 /* Services hub: park the filter bar below the header, which sits under the contact bar on desktop */
 @media (min-width:1051px){.svc-hub3-tabs-wrap{top:calc(var(--dv-tb,40px) + 86px)}.svc-hub3-group{scroll-margin-top:calc(var(--dv-tb,40px) + 164px)}}
+
+/* DV-WHATSAPP v1 — WhatsApp contact button injected by main.js (replaced the chat
+   launcher, Dec 2026). The back-to-top button already clears this spot
+   (.to-top{bottom:92px} in style.css). #108542 keeps white text at 4.7:1. */
+.dv-wa{position:fixed;right:20px;bottom:20px;z-index:9998;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:999px;background:#108542;color:#fff;font-weight:700;font-size:1rem;line-height:1;text-decoration:none;box-shadow:0 10px 30px rgba(16,133,66,.35);transition:transform .2s,box-shadow .2s,background-color .2s}
+.dv-wa:hover{background:#0c6f37;color:#fff;transform:translateY(-2px);box-shadow:0 14px 36px rgba(16,133,66,.45)}
+.dv-wa:focus-visible{outline:3px solid #0b1220;outline-offset:3px}
+[data-theme="dark"] .dv-wa:focus-visible{outline-color:#fff}
+.dv-wa svg{width:26px;height:26px;flex:0 0 auto}
+.dv-mbar a.dv-m-wa{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:12px;font:inherit;font-weight:700;font-size:.98rem;text-decoration:none;border:2px solid #22c55e}
+@media (max-width:768px){.dv-wa{display:none}}
+@media (prefers-reduced-motion:reduce){.dv-wa{transition:none}.dv-wa:hover{transform:none}}
