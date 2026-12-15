@@ -131,3 +131,10 @@ a.mini-rating{text-decoration:none;transition:border-color .2s,box-shadow .2s}a.
 .dv-mbar a.dv-m-wa{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:12px;font:inherit;font-weight:700;font-size:.98rem;text-decoration:none;border:2px solid #22c55e}
 @media (max-width:768px){.dv-wa{display:none}}
 @media (prefers-reduced-motion:reduce){.dv-wa{transition:none}.dv-wa:hover{transform:none}}
+
+/* Careers: Apply buttons sit inside .container.prose, whose link colour made them green-on-green. Darker green keeps white text at AA contrast. */
+.container.prose a.btn-primary,.container.prose a.btn-primary:visited,#ca-submit{color:#fff;background:linear-gradient(135deg,#15803d 0,#166534 100%);text-decoration:none}
+.container.prose a.btn-primary:hover,#ca-submit:not(:disabled):hover{color:#fff;background:linear-gradient(135deg,#166534 0,#14532d 100%);text-decoration:none}
+.container.prose a.btn-primary:focus-visible,#ca-submit:focus-visible{outline:3px solid #0b1220;outline-offset:3px}
+[data-theme="dark"] .container.prose a.btn-primary,[data-theme="dark"] .container.prose a.btn-primary:hover{color:#fff}
+[data-theme="dark"] .container.prose a.btn-primary:focus-visible,[data-theme="dark"] #ca-submit:focus-visible{outline-color:#fff}
